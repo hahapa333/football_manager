@@ -1,7 +1,7 @@
 clouds:
   mycloud:
     auth:
-      auth_url: https://api.selvpc.ru/identity/v3
+      auth_url: https://cloud.api.selcloud.ru/identity/v3
       username: Veda
       password: mb5QMx$$79%}Jr2
       project_id: 6e47e1b2dd3d414aa9b218e2dbb78d76
